@@ -1,0 +1,7 @@
+const ATTENDANCE_STATUS = {
+  PRESENT: "PRESENT",
+  ABSENT: "ABSENT",
+  LATE: "LATE",
+};
+
+export default ATTENDANCE_STATUS;
